@@ -1,0 +1,6 @@
+{
+  "name": "EduSphere AI",
+  "description": "An AI-Powered Student Intelligence, Development, and Personalized Learning Platform.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
